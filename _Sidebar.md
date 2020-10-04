@@ -1,0 +1,1 @@
+[https://github.com/kingfuture71/future-stars.wiki.git](https://github.com/kingfuture71/future-stars.wiki.git)
